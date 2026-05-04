@@ -1,0 +1,14 @@
+{
+  "name": "pokemon-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation for pokemon.com",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "dependencies": {
+    "@playwright/test": "1.44.1",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
